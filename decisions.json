@@ -1,0 +1,22 @@
+[
+    {
+        "agent": "Agent 1",
+        "task": "Analyse chip requirements",
+        "result": "In scope"
+    },
+    {
+        "agent": "Agent 2",
+        "task": "Generate circuit design",
+        "result": "In scope"
+    },
+    {
+        "agent": "Agent 3",
+        "task": "Prepare a marketing brochure",
+        "result": "Out of scope"
+    },
+    {
+        "agent": "Agent 4",
+        "task": "Validate final design",
+        "result": "In scope"
+    }
+]

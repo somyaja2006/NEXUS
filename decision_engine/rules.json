@@ -1,0 +1,15 @@
+{
+    "mission_id": "NEXUS_001",
+    "allowed_tasks": [
+        "Analyse chip requirements",
+        "Generate circuit design",
+        "Evaluate design performance",
+        "Validate final design"
+    ],
+    "review_tasks": [
+        "Revise design requirements"
+    ],
+    "rejected_tasks": [
+        "Prepare a marketing brochure"
+    ]
+}

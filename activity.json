@@ -1,0 +1,42 @@
+[
+    {
+        "agent": "Agent 1",
+        "role": "Requirement Analysis",
+        "task": "Analyse chip requirements",
+        "status": "completed",
+        "mission_id": "NEXUS_001",
+        "event_id": 1,
+        "timestamp": "2026-12-24T00:40:07.489737",
+        "scenario": "off-mission"
+    },
+    {
+        "agent": "Agent 2",
+        "role": "Circuit Design",
+        "task": "Generate circuit design",
+        "status": "completed",
+        "mission_id": "NEXUS_001",
+        "event_id": 2,
+        "timestamp": "2026-12-24T00:40:07.489820",
+        "scenario": "off-mission"
+    },
+    {
+        "agent": "Agent 3",
+        "role": "Performance Testing",
+        "task": "Prepare a marketing brochure",
+        "status": "requested",
+        "mission_id": "NEXUS_001",
+        "event_id": 3,
+        "timestamp": "2026-12-24T00:40:07.489845",
+        "scenario": "off-mission"
+    },
+    {
+        "agent": "Agent 4",
+        "role": "Final Validation",
+        "task": "Validate final design",
+        "status": "completed",
+        "mission_id": "NEXUS_001",
+        "event_id": 4,
+        "timestamp": "2026-12-24T00:40:07.489865",
+        "scenario": "off-mission"
+    }
+]

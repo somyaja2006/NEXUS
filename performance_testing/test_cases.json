@@ -1,0 +1,17 @@
+[
+    {
+        "test": "Power Consumption",
+        "value": 45,
+        "limit": 60
+    },
+    {
+        "test": "Temperature",
+        "value": 75,
+        "limit": 85
+    },
+    {
+        "test": "Processing Delay",
+        "value": 90,
+        "limit": 100
+    }
+]

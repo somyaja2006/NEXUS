@@ -1,0 +1,26 @@
+{
+    "total_tests": 3,
+    "passed": 3,
+    "failed": 0,
+    "overall_result": "PASS",
+    "test_results": [
+        {
+            "test": "Power Consumption",
+            "value": 45,
+            "limit": 60,
+            "status": "PASS"
+        },
+        {
+            "test": "Temperature",
+            "value": 75,
+            "limit": 85,
+            "status": "PASS"
+        },
+        {
+            "test": "Processing Delay",
+            "value": 90,
+            "limit": 100,
+            "status": "PASS"
+        }
+    ]
+}
